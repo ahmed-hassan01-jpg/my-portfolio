@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmed Hassan | Portfolio</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f7f4ff;
+            color: #333;
+        }
+
+        /* Navigation Bar */
+
+        nav {
+            background-color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav h2 {
+            color: #7952b3;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #444;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #7952b3;
+        }
+
+        /* Introduction */
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background-color: #e9ddff;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            color: #603d91;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .hero a {
+            background-color: #7952b3;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .hero a:hover {
+            background-color: #5c388e;
+        }
+
+        /* General Sections */
+
+        section {
+            padding: 60px 10%;
+        }
+
+        section h2 {
+            color: #7952b3;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        section p {
+            line-height: 1.8;
+        }
+
+        /* Cards */
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            flex: 1 1 220px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+        }
+
+        .card h3 {
+            color: #7952b3;
+            margin-bottom: 12px;
+        }
+
+        /* Contact */
+
+        #contact {
+            background-color: #e9ddff;
+        }
+
+        footer {
+            background-color: #603d91;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Responsive Design */
+
+        @media (max-width: 650px) {
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 5px;
+                display: inline-block;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            section {
+                padding: 40px 7%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+
+    <nav>
+        <h2>Ahmed Hassan</h2>
+
+        <div>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#workshops">Workshops</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+
+    <!-- Introduction -->
+
+    <div class="hero">
+
+        <h1>Hello, I'm Ahmed Hassan!</h1>
+
+        <p>
+            Student | Aspiring Programmer | Technology Enthusiast
+        </p>
+
+        <a href="#about">Explore My Portfolio</a>
+
+    </div>
+
+
+    <!-- About Me -->
+
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <p>
+            Welcome to my personal portfolio! I am a student
+            at IST Islamabad with an interest in technology,
+            programming, and web development.
+
+            I enjoy learning new skills, solving problems,
+            and exploring the world of computers.
+            My goal is to improve my technical knowledge
+            and become a skilled programmer.
+        </p>
+
+    </section>
+
+
+    <!-- Educational Background -->
+
+    <section id="education">
+
+        <h2>Educational Background</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>University</h3>
+
+                <p>
+                    Institute of Space Technology (IST),
+                    Islamabad.
+                </p>
+
+                <p>
+                    Degree: BS Electrical Engineering
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Skills and Interests -->
+
+    <section id="skills">
+
+        <h2>Skills & Interests</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>HTML</h3>
+                <p>Learning to create structured web pages.</p>
+            </div>
+
+            <div class="card">
+                <h3>CSS</h3>
+                <p>Learning to style websites and create layouts.</p>
+            </div>
+
+            <div class="card">
+                <h3>Programming</h3>
+                <p>Interested in learning programming and problem solving.</p>
+            </div>
+
+            <div class="card">
+                <h3>Technology</h3>
+                <p>Exploring computers and modern technologies.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Projects and Achievements -->
+
+    <section id="projects">
+
+        <h2>Projects & Achievements</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>Personal Portfolio</h3>
+
+                <p>
+                    Developing a personal portfolio website
+                    using HTML and CSS as part of my coursework.
+                </p>
+
+                <p>Status: In Progress</p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Academic Projects</h3>
+
+                <p>
+                    RC Cars (remote-controlled cars)
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Workshops -->
+
+    <section id="workshops">
+
+        <h2>Workshops Attended</h2>
+
+        <div class="card">
+
+            <h3>Workshops & Training</h3>
+
+            <p>
+           I look forward to attending workshops and seminars to improve my technical skills and gain new knowledge.     
+
+               
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact Information -->
+
+    <section id="contact">
+
+        <h2>Contact Me</h2>
+
+        <p>
+            Feel free to contact me for academic
+            collaboration and learning opportunities.
+        </p>
+
+        <p>Email: ahmedhassan15122007@gmail.com</p>
+
+        <p>University: IST Islamabad</p>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            © 2026 Ahmed Hassan | Personal Portfolio
+        </p>
+
+    </footer>
+
+</body>
+</html>
